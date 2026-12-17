@@ -1,3 +1,6 @@
+# 1.0.6
+- ported to Geode 6 and GD 2.209
+
 # 1.0.5
 - Fixed endscreen
 - Cleaned code
